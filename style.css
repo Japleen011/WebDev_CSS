@@ -1,0 +1,19 @@
+/* colour property : color:r(red)g(green)b(blue)___0 to 255 */
+/* hexadecimal, oo-ff, --r--g--b,ff0000(red color) */
+
+h3{
+    color:blueviolet;
+}
+p{
+    color:purple
+}
+button{
+    color:#ff0000
+}
+body{
+    background-color: black;
+}
+
+button{
+    background-color:rgb(255,255,0);
+}
