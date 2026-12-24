@@ -1,0 +1,21 @@
+/* universal selector */
+*{
+    color:blue;
+}
+
+/* element selector--- more priority given by css instead of universal */
+h1{
+    color:brown;
+}
+/* baad mei jo kiya vo change hojata hai and elemetal selector work on complete h1*/
+
+/* id selector ---- unique name*/
+#headingOneTwo {
+      color:chocolate
+}
+
+/* class selector----for multiple elements giving same style */
+.classselector{
+    color:crimson
+}
+
