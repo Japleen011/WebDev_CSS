@@ -1,0 +1,72 @@
+#one{
+    /* /
+       /    this way is height */
+    height: 100px;
+    background-color: pink;
+
+    /* ------ this is width */
+    width: 100px;
+
+    /*  border */
+    border-width: 4px;
+    border-style: solid;
+    border-color: black;
+
+    /* this is allign w.r.t its box */
+    text-align: center;
+
+    border: 2px solid black;
+    /* shrt way to write  border: width style colour;*/
+
+    border-radius: 10px;
+    /* to reound the corners of box */
+
+}
+
+#two{
+    /* to create a circle forst set height and width same, them make border radius 50% */
+
+    height: 100px;
+    background-color: rgb(245, 71, 100);
+    width: 100px;
+    border-radius: 50%;
+
+}
+
+#one{
+    /* padding  : space between content and border */
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+    /* shorthand  */
+    padding: 25px;
+    /* trbl same height followed */
+
+    padding:10px 30px 10px 30px;
+    /* top right bottom left ...clockwise{s dir} */
+
+}
+
+div{
+     /* margin: aream between two boxes */
+     margin-top: 50px;
+     margin-bottom: 50px;
+     margin-left: 55px;
+     margin-right: 55px;
+
+     /* short hand is same as padding(trbl) */
+}
+
+h1{
+    width: 200px;
+    height: 100px;
+    background-color: aqua;
+    border-width: 3px;
+    border-style: dashed;
+    border-color: blue;
+
+    text-align: center;
+    /* it is in center acc to its box */
+}
